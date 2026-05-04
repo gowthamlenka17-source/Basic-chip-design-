@@ -1,2 +1,2 @@
 # Basic-chip-design-
-Basic VLSI chip design project focusing on digital logic circuits, logic gates, and fundamental design concepts.
+This project focuses on the fundamentals of VLSI chip design using digital logic concepts. It includes understanding of logic gates, basic circuit design, and the overall chip design flow. The project helped in building a strong foundation in digital electronics and VLSI technology.
